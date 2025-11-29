@@ -1,0 +1,7 @@
+* [🏠 首页](Home)
+* [🚀 安装指南](Installation)
+* [📖 使用教程](Usage)
+  * [获取 Cookie](Usage#1-准备工作获取-cookie)
+  * [发送弹幕](Usage#2-发送弹幕-核心流程)
+  * [校验与监视](Usage#3-可选-校验和修改弹幕)
+* [🤝 参与贡献](Contributing)
